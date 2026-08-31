@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0, viewport-fit=cover">
+    <meta name="description" content="WorkFlowy is an organizational tool that makes life easier. It&#x27;s a surprisingly powerful way to take notes, make lists, collaborate, brainstorm, plan and generally organize your brain.">
+    <link rel="shortcut icon" type="image/x-icon" href="/media/i/favicon.ico">
+
+    
+
+    <script type="text/javascript" nonce="iqpSHRPecmrqdRqiDq3Jlg==">
+      
+
+// Track the client version and send it to the server so that if there
+// are future server changes that invalidate something on the client
+// side, we can let the user know. We only need to change this version
+// number if/when such changes happen.
+var CLIENT_VERSION = 21;
+
+var FULL_OFFLINE_ENABLED = false;
+var GUIDE_ID = undefined;
+var IS_GUIDE_MODE = false;
+var STRIPE_PUBLIC_KEY = "pk_live_JUzmGXmnu2VwqZRZiK0GsOBh001fLChqbw";
+var LOG_DEBUG_MESSAGES = false;
+var DEMO_MODE = false;
+
+// So we can make changes on a guide without impacting anything, let's make guide mode into demo mode.
+if (IS_GUIDE_MODE) {
+    DEMO_MODE = true;
+}
+var EMBED = false;
+
+
+var FIRST_LOAD_FLAGS = {
+    showFriendRecommendation: false,
+    showUpgradeDialog: false,
+};
+
+var READ_ONLY_MAIN_TREE = false;
+var PAYMENT_PLANS = {"individual": [{"type": "individual", "plan_id": "pro_monthly_9", "dollars": 8.99, "description": "$8.99 / month (paid monthly)", "country": "us"}, {"type": "individual", "plan_id": "pro_yearly_84", "dollars": 83.88, "description": "$6.99 / month ($83.88 paid annually)", "default": true, "country": "us"}, {"type": "individual", "plan_id": "pro_monthly_inr", "dollars": 299, "description": "\u20b9299 / month (paid monthly)", "country": "in"}, {"type": "individual", "plan_id": "pro_yearly_inr", "dollars": 2988, "description": "\u20b9249 / month (\u20b92988 paid annually)", "default": true, "country": "in"}, {"type": "individual", "plan_id": "pro_monthly_brl_2", "dollars": 2200, "description": "R$ 22 / month (paid monthly)", "country": "br"}, {"type": "individual", "plan_id": "pro_yearly_brl_2", "dollars": 20400, "description": "R$ 17 / month (R$ 204 paid annually)", "default": true, "country": "br"}], "team": [{"type": "team", "plan_id": "teams_yearly_84", "dollars": 83.88, "price": "$6.99", "description": "<b>$6.99</b> per team member per month (billed anually)", "default": true}, {"type": "team", "plan_id": "teams_monthly_9", "dollars": 8.99, "price": "$8.99", "description": "<b>$8.99</b> per team member per month"}]};
+
+    </script>
+    <script type="text/javascript" nonce="iqpSHRPecmrqdRqiDq3Jlg==">
+      window.VERSION = "4.3.2608261810"
+    </script>
+    <script src="/media/js/wf-runtime.e4541b74d3be.js"></script>
+
+    <link rel="stylesheet" type="text/css" href="/media/css/reset.11b989919d8b.css" >
+    <link rel="stylesheet" type="text/css" media="print" href="/media/css/print.d1f0740c35e7.css" />
+
+    <link rel="preconnect" href="https://sentry.workflowy.com/api/3/envelope/" />
+    <link rel="dns-prefetch" href="https://sentry.workflowy.com/api/3/envelope/" />
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <link rel="apple-touch-icon" href="/media/i/icon-57x57.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="/media/i/icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="114x114" href="/media/i/icon-114x114.png" />
+    
+    <link rel="apple-touch-startup-image" href="/media/i/workflowy-startup-image.png">
+    
+
+    
+    <meta name="robots" content="noindex, nofollow">
+    
+
+    
+    <meta name="referrer" content="never">
+
+    
+    <meta name="msapplication-TileImage" content="/media/i/logo.png"/>
+    <meta name="msapplication-TileColor" content="#333333"/>
+    
+    <meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE" />
+
+    
+    <title>WorkFlowy - Organize your brain.</title>
+    
+
+    
+
+    <link rel="preload" href="/media/fonts/noto-emoji/NotoEmoji-VariableFont_wght.87d09f238c0d.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="/media/fonts/fonts.2fbd08dd2b7d.css">
+    <link rel="stylesheet" href="/media/themes/design.406173c7336d.css">
+    <link rel="stylesheet" href="/media/themes/default.596f0f5da931.css" />
+    <link rel="stylesheet" href="/media/themes/dark.e89fc9390998.css" />
+    <link rel="stylesheet" href="/media/themes/hacker.3936f4eebc54.css" />
+    <link rel="stylesheet" href="/media/themes/space.33bb476cf74f.css" />
+    <link rel="stylesheet" href="/media/themes/steel.53b0f93b8192.css" />
+    <link rel="stylesheet" href="/media/themes/vintage.9870b445bb46.css" />
+    <link rel="stylesheet" href="/media/themes/wood.e9e76ce2ae48.css" />
+    <link rel="stylesheet" href="/media/themes/neo.31a6806fd81f.css" />
+    <link rel="stylesheet" href="/media/themes/catppuccin.02549144d58f.css" />
+    <link rel="stylesheet" href="/media/themes/moon.293eedd5b4d1.css" />
+    <link rel="stylesheet" href="/media/themes/robot.2e26734a3e35.css" />
+    <link rel="stylesheet" href="/media/themes/glass.4d78f3d955e5.css" />
+    <link rel="stylesheet" href="/media/themes/chocolate.94b03938a637.css" />
+    <link rel="stylesheet" href="/media/themes/matcha.425d31dd7ee5.css" />
+    <link rel="stylesheet" href="/media/themes/one_dark.80644dd1cf23.css" />
+  </head>
+
+  <body class=" _theme-dark font-system">
+    <style>
+  #loadingScreen {
+    position: fixed;
+    width: 64px;
+    height: 64px;
+    top: 50%;
+    left: 50%;
+    margin-left: -32px;
+    margin-top: -32px;
+    color: #ddd;
+  }
+  #loadingScreen>.b {
+    position: absolute;
+    left: 3px;
+    transform-origin: 58px 50%;
+  }
+  #loadingScreen>.b>.c {
+    border: 3px solid currentColor;
+    width: 12px;
+    height: 12px;
+    border-radius: 9px;
+  }
+  #loadingScreen>.b>.l {
+    width: 36px;
+    height: 3px;
+    background: currentColor;
+    position: absolute;
+    left: 22px;
+    top: 8px;
+  }
+
+  #b1 {animation: b1 1.5s infinite 0s;}
+  #b2 {animation: b2 1.5s infinite 0s;}
+  #b3 {animation: b3 1.5s infinite 0s;}
+  #b4 {animation: b4 1.5s infinite 0s;}
+  #b5 {animation: b5 1.5s infinite 0s;}
+  #b6 {animation: b6 1.5s infinite 0s;}
+  @keyframes b1 {
+    0%{transform: translate(0px, 0px) scale(1)}
+    100%{transform: translate(0, -24px) scale(1.4); opacity: 0}
+  }
+  @keyframes b2 {
+    0%{transform: translate(0, 16px) scale(0.6)}
+    100%{transform: translate(0, 0) scale(1)}
+  }
+  @keyframes b3 {
+    0%{transform: translate(0, 21px) scale(0.2); opacity: 0}
+    100%{transform: translate(0, 16px) scale(0.6); opacity: 1}
+  }
+  @keyframes b4 {
+    0%{transform: translate(0, 27px) scale(0.2); opacity: 0}
+    100%{transform: translate(0, 30px) scale(0.6); opacity: 1}
+  }
+  @keyframes b5 {
+    0%{transform: translate(0, 30px) scale(0.6)}
+    100%{transform: translate(0, 46px) scale(1)}
+  }
+  @keyframes b6 {
+    0%{transform: translate(0, 46px) scale(1)}
+    100%{transform: translate(0, 70px) scale(1.4); opacity: 0}
+  }
+</style>
+<div id="loadingScreen">
+  <div id="b1" class="b">
+  <div class="c"></div>
+  <div class="l"></div>
+  </div>
+  <div id="b2" class="b">
+  <div class="c"></div>
+  <div class="l"></div>
+  </div>
+  <div id="b3" class="b">
+  <div class="c"></div>
+  <div class="l"></div>
+  </div>
+  <div id="b4" class="b">
+  <div class="c"></div>
+  <div class="l"></div>
+  </div>
+  <div id="b5" class="b">
+  <div class="c"></div>
+  <div class="l"></div>
+  </div>
+  <div id="b6" class="b">
+  <div class="c"></div>
+  <div class="l"></div>
+  </div>
+</div>
+<script nonce="iqpSHRPecmrqdRqiDq3Jlg==">
+  try {
+    if (window.localStorage) {
+      const bg = window.localStorage.getItem('loadingBackground');
+      const fg = window.localStorage.getItem('loadingForeground');
+      const screen = document.getElementById('loadingScreen');
+      if (bg && fg) {
+        document.body.style.background = bg;
+        screen && (screen.style.color = fg);
+      }
+    }
+  } catch (e) {
+    console.warn(e);
+  }
+</script>
+
+
+    <script nonce="iqpSHRPecmrqdRqiDq3Jlg==">
+      navigator.serviceWorker && navigator.serviceWorker.register("/media/serviceworker.js", { scope: '/' })
+      window.uses = []
+      window.VERSION_TAGS = []
+
+      if (location.host.match(/beta/)) {
+        window.VERSION_TAGS.push("beta")
+      }
+
+      if (/edg/i.test(navigator.userAgent)) {
+        window.VERSION_TAGS.push("edge")
+      } else if (/(chrome|chromium)/i.test(navigator.userAgent)) {
+        var m = navigator.userAgent.match(/chrome\/(\d+)/i)
+        window.VERSION_TAGS.push(m ? "chrome-" + m[1] : "chrome")
+      } else if (/firefox/i.test(navigator.userAgent)) {
+        window.VERSION_TAGS.push("ff")
+      } else if (/safari/i.test(navigator.userAgent)) {
+        window.VERSION_TAGS.push("safari")
+      }
+
+      document.body.dataset.url = location.href
+    </script>
+    <script src="/media/js/wire.3be5efa61ae3.js"></script>
+    <script src="/media/js/wf-web.a6f7e02529d2.js"></script>
+    <script src="/media/js/polyfills.d2ccaef39f57.js"></script>
+    <link href="/media/css/tailwind.884cb83742b4.css" type="text/css" rel="stylesheet">
+    <link href="/media/js/wf-base.60f537eeb818.css" type="text/css" rel="stylesheet">
+    <script src="/media/js/wf-base-conf.52dd9a148f8c.js"></script>
+    <script src="/media/js/wf-base.3d9a4ca66691.js"></script>
+
+    
+
+    
+
+    <script id="experiment" nonce="iqpSHRPecmrqdRqiDq3Jlg=="></script>
+    <script nonce="iqpSHRPecmrqdRqiDq3Jlg==">
+      document.getElementById("experiment").src =
+        location.href.match(/localhost:8000/)
+          ? "/media/js/wf-experiment.1a36a372fb0e.js"
+          : "https://beta.workflowy.com/media/js/wf-experiment.js"
+    </script>
+
+    <script nonce="iqpSHRPecmrqdRqiDq3Jlg==">
+      
+    </script>
+
+    <script src="/user_script/"></script>
+  </body>
+</html>
